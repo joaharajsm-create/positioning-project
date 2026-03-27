@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <style>
+        div{
+            background-color: indigo;
+            padding:10px;
+        }
+        div.relative {
+            position: relative;
+            left: 30px;
+            border: 3px solid #73AD21;
+        }
+
+        div.fixed {
+            position: fixed;
+            top: 0;
+            left: 30px;
+            width: 300px;
+            opacity: 0.4;
+            border: 3px solid indigo;
+        }
+
+        div.absolute {
+            position: absolute;
+            right: 30px;
+            border: 3px solid blue;
+        }
+
+        div.sticky {
+            position: sticky;
+            top: 5px;
+            right: 30px;
+            width: 300px;
+            opacity: 0.6;
+            border: 3px solid red;
+        }
+    </style>
+</head>
+
+<body>
+        <h2>positions</h2>
+        <p>An element with position: relative; is positioned relative to its normal position:</p>
+        <div class="relative" style="font-weight: bold;">
+            This div element has position: relative;
+        </div><br><br>
+        <div class="fixed" style="font-weight: bold;">
+         <strong>   This div element has position: fixed; </strong>
+        </div><br><br>
+        <div class="absolute" style="font-weight: bold;">
+            This div element has position: absolute;
+        </div><br><br>
+        <div class="sticky" style="font-weight: bold; color: blue;">
+           <strong> This div element has position: sticky;</strong>
+        </div>
+</body>
+</html>
